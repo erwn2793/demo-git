@@ -1,7 +1,7 @@
 Cafetería Escuela Global
 ========================
 
-Menú del día: café y pan
+Menú del día: café, pan y fruta
 Horario: lunes a viernes, 8:00 a 18:00
 Contacto: pendiente
 Versión: 1.1.0
