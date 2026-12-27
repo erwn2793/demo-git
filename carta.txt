@@ -1,0 +1,7 @@
+Cafetería Escuela Global
+========================
+
+Menú del día: café y pan
+Horario: por confirmar
+Contacto: pendiente
+Versión: 1.0.0
